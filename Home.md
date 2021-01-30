@@ -1,1 +1,1 @@
-Welcome to the human-GEM wiki!
+Welcome to the Human-GEM wiki!
