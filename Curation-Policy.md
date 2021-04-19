@@ -6,11 +6,11 @@
      - Specify the PR type (Features, Fixes, Style, or mixes) and associate with corresponding issue
      - Briefly describe the changes with enough detial informaiton
 
-  2. Merge _develop_ into _master_ by accepting all changes with following commands:
+  2. Merge _develop_ into _master_ by accepting all changes using following commands:
 
      ​	_git checkout master_  
      ​	_git pull_  
-     ​	_git merge -Xtheirs devel -m "Human 1.6"_ (replace 1.6 with the version that should be made)  
+     ​	_git merge -Xtheirs develop -m "Human 1.7"_ (replace 1.7 with the version that should be made)  
      ​	_git push_  
 
   3. Create new release after merging
