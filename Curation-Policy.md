@@ -19,5 +19,5 @@
      - Run `increaseHumanGEMVersion` function with agreed type (major, minor or patch)
      - Before running, better sync Cobra and Raven to the latest version
      - Modify the numbers of rxns, mets and genes in README.md
-     - Commit the changes with message “chore: new release”
+     - Commit the changes with message “chore: new version”
      - Usually eight files are updated in this commit: 5 model files + `dependencies.txt`, `README.md`, `version.txt`  
