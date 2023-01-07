@@ -15,12 +15,13 @@ Report an issue at [here](https://github.com/SysBioChalmers/Human-GEM/issues), i
 
 If you are unsure about the issue, consider asking first in our [Gitter chat room](https://gitter.im/SysBioChalmers/Human-GEM).
 
-When creating the issue, please make sure:
+When creating `issue` or `discussion`, please make sure:
 
 * You checked that a similar issue does not exist already
 * You tested your code (if any) with all requirements for running the model.
 * You did your analysis in the `main` branch of the repository.
 * You provide any necessary files/links needed for understanding the issue.
+* To reserve enough time for communication and debate, `issues` and `discussions` should be kept open for at least one week before closing
 
 Feel free to also comment on any of the [open issues](https://github.com/SysBioChalmers/Human-GEM/issues).
 
@@ -37,7 +38,6 @@ Here's how to set up Human-GEM to contribute small features or changes. This sho
 2. Modify model file `Human-GEM.yml` and/or annotation files `reactions.tsv`, `metabolites.tsv`, and `genes.tsv`, and commit changes as suggested below in "Semantic commits". 
 
 3. Submit a pull request from the `develop` branch of the forked repository to the `develop` branch of the original `SysBioChalmers/Human-GEM` repository. We recommend ticking the box "Allow edits from maintainers" if you wish for us to be able to contribute directly to your branch (speeding-up the reviewing process).
-
 
 Finally, and for larger features that you want to work on collaboratively, you may consider to first request to join our development team to get write access to the repository so that you can create a branch directly in the main repository (or simply ask the administrator to create a branch for you). Once you have a new branch, you can push your changes directly to the main repository and when finished, submit a pull request from that branch to `develop`.
 
