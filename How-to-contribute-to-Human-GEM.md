@@ -22,7 +22,7 @@ When creating `issue` or `discussion`, please make sure:
 * You did your analysis in the `main` branch of the repository.
 * You provide any necessary files/links needed for understanding the issue.
 * To reserve enough time for communication and debate, `issues` and `discussions` should be kept open for at least one week before closing.
-* "Premature optimization is the root of all evil".
+* "We should forget about small efficiencies, say about 97% of the time: premature optimization is the root of all evil."
 
 Feel free to also comment on any of the [open issues](https://github.com/SysBioChalmers/Human-GEM/issues).
 
