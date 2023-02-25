@@ -1,6 +1,6 @@
 ### Steps in making a new release
 
-  1. Start a PR from _develop_ to _main_ with following messages
+  1. Start a PR from _**develop**_ to _**main**_ with following messages
 
      - List PRs from the previous release until now in a descending order (latest PR first)
      - Specify the PR type (Features, Fixes, Style, or mixes) and associate with corresponding issue
@@ -15,9 +15,9 @@
 
   3. Create new release after merging
 
-     - Go to `Human-GEM` folder and change to *main* branch
-     - Run `increaseHumanGEMVersion` function with agreed type (major, minor or patch)
-     - Before running, better sync Cobra and Raven to the latest version
-     - Modify the numbers of rxns, mets and genes in README.md
-     - Commit the changes with message “chore: new version”
+     - Go to local `Human-GEM` folder and change to *main* branch
+     - Run [increaseHumanGEMVersion](https://github.com/SysBioChalmers/Human-GEM/blob/main/code/io/increaseHumanGEMVersion.m) function with agreed type (`major`, `minor` or `patch`)
+     - Before running, better sync **Cobra** and **Raven** to the latest version
+     - Modify the numbers of **rxns**, **mets** and **genes** in `README.md` file
+     - Commit the changes with message “**chore: new version**”
      - Usually eight files are updated in this commit: 5 model files + `dependencies.txt`, `README.md`, `version.txt`  
