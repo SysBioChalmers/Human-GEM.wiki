@@ -13,7 +13,9 @@
      ​	_git merge -Xtheirs develop -m "Human 1.7"_ (replace 1.7 with the version that should be made)  
      ​	_git push_  
 
-  3. Create new release after merging
+  3. Run gene essentiality with DepMap, following the instructions in the Human-GEM-guide.
+
+  4. Create new release after merging
 
      - Go to local `Human-GEM` folder and change to *main* branch
      - Run [increaseHumanGEMVersion](https://github.com/SysBioChalmers/Human-GEM/blob/main/code/io/increaseHumanGEMVersion.m) function with agreed type (`major`, `minor` or `patch`)
